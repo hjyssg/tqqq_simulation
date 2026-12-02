@@ -66,6 +66,8 @@
 ### 2.2 `scripts/Comparison_Script/`
 - **compare_qqq_with_bitcoin_return.py**：NDX vs BTC 月度资金曲线
 - **compare_two_stock_line_chart.py**：双标的月度收益曲线对比
+- **compare_qqq_with_brk.py**：QQQ vs BRK-B 过去 10 年表现对比（收益/风险指标 + 回撤 + 逐年收益，输出到 `reports/qqq_vs_brk/`）
+- **compare_qqq_spy_brk_report.py**：QQQ / SPY / BRK-B 过去 30 年 & 20 年长期表现报告（自包含 HTML，输出到 `reports/qqq_spy_brk/`）
 
 ### 2.3 `scripts/FIRE/`
 - **fire_spending_prediction.py**：确定性 FIRE 资产消耗预测

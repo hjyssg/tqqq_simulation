@@ -10,7 +10,7 @@
     - 1Y / 3Y / 5Y   过去 1/3/5 年
     - Max     自上市至今
 
-输出：一个自包含的 HTML（图表 + 表格 + 文字）到 output/ 目录。
+输出：一个自包含的 HTML（图表 + 表格 + 文字）到 reports/etf_window_returns/ 目录。
 """
 import os
 import sys
@@ -57,7 +57,7 @@ WINDOWS = [
 
 _SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 _DATA_DIR = os.path.join(_SCRIPT_DIR, "..", "..", "data")   # repo_root/data
-_OUTDIR = os.path.join(_SCRIPT_DIR, "..", "..", "output")   # repo_root/output
+_OUTDIR = os.path.join(_SCRIPT_DIR, "..", "..", "reports", "etf_window_returns")   # repo_root/reports/etf_window_returns
 
 
 def load_adj_close(filename):
@@ -357,7 +357,7 @@ def main():
 
     outdir = os.path.abspath(_OUTDIR)
     os.makedirs(outdir, exist_ok=True)
-    outfile = os.path.join(outdir, f"etf_window_returns_{latest_dt:%Y%m%d}.html")
+    outfile = os.path.join(outdir, "report.html")
     with open(outfile, "w", encoding="utf-8") as f:
         f.write(html)
 

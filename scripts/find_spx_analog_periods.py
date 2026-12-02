@@ -186,7 +186,7 @@ def main():
     if selected.empty:
         raise RuntimeError("没有足够的候选窗口；请减小 window、forward-days 或 min-history-years。")
 
-    output_dir = PROJECT_DIR / "output" / "spx_analog_periods"
+    output_dir = PROJECT_DIR / "reports" / "spx_analog_periods"
     output_dir.mkdir(parents=True, exist_ok=True)
     selected.insert(0, "rank", range(1, len(selected) + 1))
     selected.to_csv(output_dir / "analog_periods.csv", index=False, encoding="utf-8-sig", date_format="%Y-%m-%d")
