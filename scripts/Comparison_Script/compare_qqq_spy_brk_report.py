@@ -419,6 +419,8 @@ def build_html(end_date, sections, generated_at):
   th {{ background:#3498db; color:#fff; font-weight:600; }}
   tr:nth-child(even) {{ background:#f8fafb; }}
   .note {{ line-height:2.0; color:#34495e; }}
+  .lead {{ font-size:15px; color:#1a1a2e; background:#eef6fd; border-left:4px solid #3498db;
+          padding:10px 14px; border-radius:6px; margin:14px 0 6px; }}
   .legend {{ color:#7f8c8d; font-size:13px; }}
   img {{ max-width:100%; border-radius:8px; }}
 </style>
@@ -428,6 +430,7 @@ def build_html(end_date, sections, generated_at):
   <h1>📊 QQQ / SPY / BRK-B · 过去 30 年 &amp; 20 年表现报告</h1>
   <p class="asof">数据截至 <b>{end_date}</b> ｜ 收益率口径：Adj Close（复权价，含分红再投资）｜
      生成时间 {generated_at} ｜ 数据来源：yfinance / 东方财富 / Sina（见文末说明）</p>
+  <p class="lead">{end_date.year} 年巴菲特去世，特此对伯克希尔·哈撒韦（BRK-B）与两大指数（QQQ、SPY）的长期回报做一次客观对比。</p>
 {cards}
   <div class="card">
     <h2>数据说明与局限</h2>
