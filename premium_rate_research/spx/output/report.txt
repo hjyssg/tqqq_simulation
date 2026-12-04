@@ -1,5 +1,5 @@
 资产: SPX QDII
-QDII 数据源: D:\Git\tqqq_simulation\premium_rate_research\spx\513650.SS.csv
+QDII 数据源: D:\Git\market_history_lab\premium_rate_research\spx\513650.SS.csv
 校验日: 2026-02-09
 已知溢价率: 2.94%
 回算溢价率: 2.94%

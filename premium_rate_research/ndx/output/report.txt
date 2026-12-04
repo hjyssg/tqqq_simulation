@@ -1,5 +1,5 @@
 资产: NDX QDII
-QDII 数据源: D:\Git\tqqq_simulation\premium_rate_research\ndx\159941.SZ.csv
+QDII 数据源: D:\Git\market_history_lab\premium_rate_research\ndx\159941.SZ.csv
 校验日: 2026-02-09
 已知溢价率: 4.69%
 回算溢价率: 4.69%
